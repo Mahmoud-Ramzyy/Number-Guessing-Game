@@ -67,7 +67,7 @@ def chk():
             attempts -= 1
             end = time.time()
             print(f"Congratulations! You guessed the correct number in {chances-attempts} attempts.")
-            print(f"Elapsed time: {end - begin:.1f} seconds\n")
+            print(f"Elapsed time: {end - begin:.2f} seconds\n")
             break
         elif guessed_num < num:
             attempts -= 1
